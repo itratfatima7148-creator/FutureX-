@@ -1,2 +1,2 @@
 # FutureX-
-A platform for everyone find any tutior scholarships and apply jobs
+A platform for everyone where u can  find any tuitor,scholarships and apply the links for jobs etc
